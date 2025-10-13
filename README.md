@@ -1,16 +1,14 @@
 # Patient Readmission Risk Scoring
 
-\[!\[Python 3.11](https://img.shields.io/badge/Python-3.11-blue)](https://www.python.org/downloads/release/python-3110/)
+\[!\[Python 3.11](https://img.shields.io/static/v1?label=Python\&message=3.11\&color=blue)](https://www.python.org/downloads/release/python-3110/)
 
-\[!\[Frameworks](https://img.shields.io/badge/Frameworks-ScikitLearn%2C%20XGBoost%2C%20CatBoost-green)](https://scikit-learn.org/stable/)
+\[!\[Frameworks](https://img.shields.io/static/v1?label=Frameworks\&message=ScikitLearn%2C%20XGBoost%2C%20CatBoost\&color=green)](https://scikit-learn.org/stable/)
 
-\[!\[Optuna](https://img.shields.io/badge/Optimization-Optuna-orange)](https://optuna.org/)
+\[!\[Optuna](https://img.shields.io/static/v1?label=Optimization\&message=Optuna\&color=orange)](https://optuna.org/)
 
-\[!\[SHAP](https://img.shields.io/badge/Explainability-SHAP-yellow)](https://github.com/slundberg/shap)
+\[!\[SHAP](https://img.shields.io/static/v1?label=Explainability\&message=SHAP\&color=yellow)](https://github.com/slundberg/shap)
 
-\[!\[License: MIT](https://img.shields.io/badge/License-MIT-lightgrey)](LICENSE)
-
-Predictive Modeling and Explainable AI Framework
+\[!\[License: MIT](https://img.shields.io/badge/License-MIT-lightgrey)](LICENSE)Predictive Modeling and Explainable AI Framework
 
 
 
