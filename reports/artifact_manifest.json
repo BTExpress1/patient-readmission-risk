@@ -1,0 +1,24 @@
+{
+  "model_files": [
+    "..\\models\\catboost_final_model.cbm",
+    "..\\models\\catboost_test_proba.npy",
+    "..\\models\\final_metrics.json",
+    "..\\models\\feature_meta.json",
+    "..\\models\\val_predictions.parquet"
+  ],
+  "report_tables": [
+    "..\\reports\\test_scored.csv",
+    "..\\reports\\figures\\shap_global_importance_top40.csv",
+    "..\\reports\\figures\\precision_recall_at_k.csv"
+  ],
+  "figures": [
+    "..\\reports\\figures\\shap_global_importance_top20.png",
+    "..\\reports\\figures\\shap_summary_beeswarm.png",
+    "..\\reports\\figures\\shap_dependence_grid_top6.png",
+    "..\\reports\\figures\\shap_interaction_heatmap_top20.png",
+    "..\\reports\\figures\\calibration_curve_test.png",
+    "..\\reports\\figures\\pr_with_isoF1_test.png",
+    "..\\reports\\figures\\cumulative_gains_test.png",
+    "..\\reports\\figures\\lift_curve_test.png"
+  ]
+}
