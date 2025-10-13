@@ -1,22 +1,14 @@
 # Patient Readmission Risk Scoring
 
-\[!\[Python 3.11](https://img.shields.io/badge/Python-3.11-blue?logo=python\&logoColor=white)](https://www.python.org/downloads/release/python-3110/)
+\[!\[Python 3.11](https://img.shields.io/badge/Python-3.11-blue)](https://www.python.org/downloads/release/python-3110/)
 
+\[!\[Frameworks](https://img.shields.io/badge/Frameworks-ScikitLearn%2C%20XGBoost%2C%20CatBoost-green)](https://scikit-learn.org/stable/)
 
+\[!\[Optuna](https://img.shields.io/badge/Optimization-Optuna-orange)](https://optuna.org/)
 
-\[!\[Framework](https://img.shields.io/badge/Framework-ScikitLearn%20%7C%20XGBoost%20%7C%20CatBoost-green)](https://scikit-learn.org/stable/)
+\[!\[SHAP](https://img.shields.io/badge/Explainability-SHAP-yellow)](https://github.com/slundberg/shap)
 
-
-
-\[!\[Optuna Optimization](https://img.shields.io/badge/Optimization-Optuna-orange)](https://optuna.org/)
-
-
-
-\[!\[Explainability](https://img.shields.io/badge/Explainability-SHAP-yellow)](https://github.com/slundberg/shap)
-
-
-
-\[!\[License: MIT](https://img.shields.io/badge/License-MIT-lightgrey.svg)](LICENSE)
+\[!\[License: MIT](https://img.shields.io/badge/License-MIT-lightgrey)](LICENSE)
 
 
 
