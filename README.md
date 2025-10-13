@@ -2,19 +2,23 @@
 
 \[!\[Python 3.11](https://img.shields.io/static/v1?label=Python\&message=3.11\&color=blue)](https://www.python.org/downloads/release/python-3110/)
 
-\[!\[Python](https://img.shields.io/badge/python-3.11-blue)](https://www.python.org/downloads/release/python-3110/)  
-
-\[!\[Frameworks](https://img.shields.io/static/v1?label=Frameworks\&message=ScikitLearn%2C%20XGBoost%2C%20CatBoost\&color=green)](https://scikit-learn.org/stable/)
 
 
+\[!\[Frameworks](https://img.shields.io/static/v1?label=Frameworks\&message=ScikitLearn,%20XGBoost,%20CatBoost\&color=green)](https://scikit-learn.org/stable/)
 
-\[!\[scikit-learn](https://img.shields.io/badge/scikit--learn-1.3+-F7931E?logo=scikit-learn\&logoColor=white)](https://scikit-learn.org/stable/)  
+
+
+\[!\[scikit-learn](https://img.shields.io/badge/scikit-learn-1.3%2B-F7931E?logo=scikit-learn\&logoColor=white)](https://scikit-learn.org/stable/)
 
 
 
 \[!\[Optuna](https://img.shields.io/static/v1?label=Optimization\&message=Optuna\&color=orange)](https://optuna.org/)
 
+
+
 \[!\[SHAP](https://img.shields.io/static/v1?label=Explainability\&message=SHAP\&color=yellow)](https://github.com/slundberg/shap)
+
+
 
 \[!\[License: MIT](https://img.shields.io/badge/License-MIT-lightgrey)](LICENSE)
 
