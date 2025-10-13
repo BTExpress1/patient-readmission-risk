@@ -1,24 +1,16 @@
-# Patient Readmission Risk Scoring
+\# Patient Readmission Risk Scoring
+
+
 
 \[!\[Python 3.11](https://img.shields.io/static/v1?label=Python\&message=3.11\&color=blue)](https://www.python.org/downloads/release/python-3110/)
 
-
-
 \[!\[Frameworks](https://img.shields.io/static/v1?label=Frameworks\&message=ScikitLearn,%20XGBoost,%20CatBoost\&color=green)](https://scikit-learn.org/stable/)
 
-
-
-\[!\[scikit-learn](https://img.shields.io/badge/scikit-learn-1.3%2B-F7931E?logo=scikit-learn\&logoColor=white)](https://scikit-learn.org/stable/)
-
-
+\[!\[scikit-learn](https://img.shields.io/badge/scikit--learn-1.3%2B-F7931E?logo=scikit-learn\&logoColor=white)](https://scikit-learn.org/stable/)
 
 \[!\[Optuna](https://img.shields.io/static/v1?label=Optimization\&message=Optuna\&color=orange)](https://optuna.org/)
 
-
-
 \[!\[SHAP](https://img.shields.io/static/v1?label=Explainability\&message=SHAP\&color=yellow)](https://github.com/slundberg/shap)
-
-
 
 \[!\[License: MIT](https://img.shields.io/badge/License-MIT-lightgrey)](LICENSE)
 
@@ -30,7 +22,7 @@ Predictive Modeling and Explainable AI Framework
 
 
 
-##### Overview
+\## Overview
 
 
 
@@ -44,7 +36,7 @@ The modeling framework leverages multiple approaches—Logistic Regression, Grad
 
 
 
-#### Objectives
+\## Objectives
 
 
 
@@ -64,7 +56,7 @@ Produce transparent model explanations for compliance and clinical adoption.
 
 
 
-#### Key Results
+\## Key Results
 
 Model	Validation AUROC	Validation AUPRC	Test AUROC	Test AUPRC
 
@@ -82,7 +74,7 @@ Performance demonstrates measurable improvement through tree-based ensemble meth
 
 
 
-#### Quick Start
+\## Quick Start
 
 1\. Clone the repository
 
@@ -146,7 +138,7 @@ Calibration and precision-recall analysis
 
 
 
-#### Pipeline Summary
+\## Pipeline Summary
 
 1\. Data Preparation
 
@@ -232,7 +224,7 @@ All figures saved under /reports/figures.
 
 
 
-#### Repository Structure
+\## Repository Structure
 
 
 
@@ -274,7 +266,7 @@ All figures saved under /reports/figures.
 
 
 
-#### Explainability Insights
+\## Explainability Insights
 
 
 
@@ -306,7 +298,7 @@ Dependence plots and interaction maps confirmed non-linear risk patterns across 
 
 
 
-#### Limitations
+\## Limitations
 
 
 
@@ -322,7 +314,7 @@ Label distribution (≈11% positive) constrains recall without over-alerting.
 
 
 
-#### Recommended Future Work
+\## Recommended Future Work
 
 
 
@@ -342,7 +334,7 @@ Transition from batch inference to REST-based model scoring for operational inte
 
 
 
-#### Environment
+\## Environment
 
 
 
@@ -362,7 +354,7 @@ Reproducibility ensured via requirements.txt and deterministic random seeds (ran
 
 
 
-#### Author
+\## Author
 
 
 
